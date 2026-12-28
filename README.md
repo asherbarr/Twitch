@@ -22,7 +22,7 @@ Windows Standalone desktop wrapper for Twitch built with C# (WinForms + WebView2
 
 | Preview |
 | :---: |
-| <img width="2492" height="1420" alt="Screenshot 2026-12-28 162105" src="https://github.com/user-attachments/assets/b8d21380-ce09-42fc-a669-3397c974838b" /> |
+| <img width="446" height="204" alt="image" src="https://github.com/user-attachments/assets/d0b92090-c1a9-4e21-8d0a-5a797d579251" /> |
 
 ## Downloads
 See the **Releases** tab (`v1.0.0`) for `TwitchStandalone-Setup.exe`, `TwitchStandalone-Setup.msi`, and `TwitchStandalone-Portable.zip`.
